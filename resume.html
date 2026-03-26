@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neelabh Raj Awasthi | Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --accent: #2563eb; /* Professional Blue */
+            --border: #eaeaea;
+            --skill-bg: #f3f4f6;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-color);
+            padding: 2rem 1rem;
+        }
+
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+        }
+
+        /* Header Section */
+        header {
+            border-bottom: 2px solid var(--text-main);
+            padding-bottom: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+        
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .contact-bar span::after { content: "|"; margin-left: 1rem; color: #ccc; }
+        .contact-bar span:last-child::after { content: ""; }
+
+        /* General Layout */
+        section { margin-bottom: 2.5rem; }
+        
+        h2 { 
+            font-size: 0.85rem; 
+            text-transform: uppercase; 
+            letter-spacing: 0.1em; 
+            color: var(--accent); 
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        .summary { font-size: 1.1rem; color: var(--text-main); font-weight: 400; }
+
+        /* Skills Tags */
+        .skills-container { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .skill-pill {
+            background: var(--skill-bg);
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* Work & Projects */
+        .item { margin-bottom: 1.5rem; }
+        .item-header { display: flex; justify-content: space-between; align-items: baseline; }
+        .item-title { font-weight: 700; font-size: 1.1rem; }
+        .item-date { font-size: 0.85rem; color: var(--text-muted); }
+        .item-subtitle { color: var(--accent); font-weight: 600; font-size: 0.95rem; margin-bottom: 0.5rem; }
+
+        ul { list-style: none; }
+        ul li { 
+            position: relative; 
+            padding-left: 1.2rem; 
+            margin-bottom: 0.4rem; 
+            font-size: 0.95rem; 
+            color: var(--text-muted);
+        }
+        ul li::before { 
+            content: "→"; 
+            position: absolute; 
+            left: 0; 
+            color: var(--accent); 
+        }
+
+        /* Education */
+        .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+        @media (max-width: 600px) {
+            .item-header { flex-direction: column; }
+            .edu-grid { grid-template-columns: 1fr; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <header>
+            <h1>Neelabh Raj Awasthi</h1>
+            <div class="contact-bar">
+                <span>Bhubaneswar, India</span>
+                <span>neelabhawasthi@gmail.com</span>
+                <span>+91-8949226797</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Summary</h2>
+            <p class="summary">
+                Computer Science undergraduate specializing in <strong>applied AI systems and backend engineering</strong>. 
+                Built enterprise-grade RAG applications with sub-second inference and secure data access. 
+                Focused on scalable, real-world AI tools. [cite: 4, 5]
+            </p>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <span class="skill-pill">C/C++</span> <span class="skill-pill">Java</span>
+                <span class="skill-pill">Python</span> <span class="skill-pill">SQL</span>
+                <span class="skill-pill">RAG</span> <span class="skill-pill">ChromaDB</span>
+                <span class="skill-pill">Flask</span> <span class="skill-pill">REST APIs</span>
+                <span class="skill-pill">Linux</span> <span class="skill-pill">Git</span>
+                <span class="skill-pill">Raspberry Pi</span> [cite: 7, 8, 9, 10, 11]
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">AI Engineering Intern</span>
+                    <span class="item-date">May 2025 — June 2025</span>
+                </div>
+                <div class="item-subtitle">ALBA</div>
+                <ul>
+                    <li>Engineered a RAG-based document intelligence system using ChromaDB for enterprise policy retrieval. [cite: 16]</li>
+                    <li>Reduced inference latency to sub-second using Groq API integration. [cite: 16]</li>
+                    <li>Designed role-based access using department-specific vector databases. [cite: 16]</li>
+                    <li>Implemented source-cited responses, session history, and text-to-speech features. [cite: 16]</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Marketing Intern</span>
+                    <span class="item-date">Jan 2025 — Present</span>
+                </div>
+                <div class="item-subtitle">Kraya and Kuber</div>
+                <ul>
+                    <li>Managed social media campaigns and analyzed performance metrics. [cite: 16]</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="item">
+                <div class="item-title">Fine Lines AI Document Intelligence</div>
+                <ul>
+                    <li>Built enterprise RAG system for document-based query answering with secure access control. [cite: 19, 20]</li>
+                </ul>
+            </div>
+            <div class="item">
+                <div class="item-title">Dynamic Pricing System</div>
+                <ul>
+                    <li>Designing pricing models based on demand, inventory, and economic constraints. [cite: 22]</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="edu-grid">
+                <div>
+                    <div class="item-title">KIIT, Bhubaneswar</div>
+                    <div class="item-date">B.Tech in Computer Science</div>
+                    <p>CGPA: 7.7 [cite: 26, 27, 28]</p>
+                </div>
+                <div>
+                    <div class="item-title">Laureate Public School</div>
+                    <div class="item-date">Class 12 (School Topper)</div>
+                    <p>Percentage: 91.2% [cite: 29, 30]</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <div class="skills-container">
+                <span class="skill-pill">Data Science (Coursera)</span>
+                <span class="skill-pill">AI (IBM)</span>
+                <span class="skill-pill">Business for Good (LBS)</span>
+                [cite: 32]
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
